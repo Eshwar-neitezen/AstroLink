@@ -7,7 +7,7 @@ The four-unit architecture remains intact: Unit 1 handles FITS acquisition, imag
 ## Findings
 
 - Unit 2 is lossy transform compression/quantization. No image bitstream, encoder/decoder, modulator, RF channel, noise injection, or BER implementation was found. It cannot be represented honestly as RF transmission.
-- `run_demo.m` is a sequential exercise runner, not the integrated per-image evaluation pipeline.
+- The integrated entry point and course-exercise runner are separated: `run_demo.m` runs the six-target pipeline, viewer, and final comparison report; `run_unit_demos.m` runs the sequential educational scripts.
 - Six independent targets are configured. Each is one astronomical object; Orion companion FITS products and its WHT/CTX extensions are not counted as extra targets.
 - The existing scientific display design is sound: source-valued arrays remain separate from asinh display copies and pseudocolour is correctly identified as display encoding.
 - Unit 4 includes morphology as a mask demonstration; it is not image restoration and should not be inserted into the transmission/reconstruction chain.
