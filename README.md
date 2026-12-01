@@ -29,7 +29,7 @@ AstroLink/
 ├── unit3/                          # Enhancement and filtering
 ├── unit4/                          # Morphology and pseudocolour
 ├── data/                           # Six selected FITS inputs and Orion manifest
-├── Documentation/                  # Audit, theory, results, validation, reference, viva
+├── Documentation/                  # Audit, theory, results, validation, and function reference
 └── results/final_report/           # Reviewed final report; other outputs are generated
 ```
 
@@ -85,7 +85,7 @@ cd AstroLink
 
 The integrated run writes per-target metrics to `results/integrated/metrics/metrics.csv` and saves source/reconstruction arrays and display products under `results/integrated/`. The report and [Results Analysis](Documentation/Results_Analysis.md) describe the measured outputs and their limits.
 
-See [Theory and Implementation](Documentation/Theory_and_Implementation.md), [Function Reference](Documentation/Function_Reference.md), [Validation Checklist](Documentation/Validation_Checklist.md), and [Viva Preparation](Documentation/Viva_Preparation.md) for details.
+See [Theory and Implementation](Documentation/Theory_and_Implementation.md), [Function Reference](Documentation/Function_Reference.md), [Validation Checklist](Documentation/Validation_Checklist.md), and [Results Analysis](Documentation/Results_Analysis.md) for technical details.
 
 ## References
 
