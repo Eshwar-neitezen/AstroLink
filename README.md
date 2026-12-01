@@ -87,12 +87,6 @@ The integrated run writes per-target metrics to `results/integrated/metrics/metr
 
 See [Theory and Implementation](Documentation/Theory_and_Implementation.md), [Function Reference](Documentation/Function_Reference.md), [Validation Checklist](Documentation/Validation_Checklist.md), and [Viva Preparation](Documentation/Viva_Preparation.md) for details.
 
-## Contributors
-
-- Eshwar Hebsur (PES1UG24EC076)
-- Danesh Sullad (PES1UG24EC061)
-- Prathamesh Shinde (PES1UG24EC153)
-
 ## References
 
 - Gonzalez, R. C., and Woods, R. E., *Digital Image Processing*, 4th ed., Pearson, 2018.
